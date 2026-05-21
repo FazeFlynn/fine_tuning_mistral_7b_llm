@@ -2,8 +2,8 @@
 
 ## Use it here:
 
-[HuggingFace](https://huggingface.co/FazeFlynn/mistral-7b-llm-architecture-expert)
-[Weight & Biases Report here](https://api.wandb.ai/links/faiz-14a-self/vn6mju0l)
+- [HuggingFace](https://huggingface.co/FazeFlynn/mistral-7b-llm-architecture-expert)
+- [Weight & Biases Report here](https://api.wandb.ai/links/faiz-14a-self/vn6mju0l)
 
 
 ---
